@@ -18,8 +18,11 @@ const LINE: string =
   "My clipboard saved my password for three weeks, then pasted it into the group chat.";
 
 function main(): void {
-  if (LINE.length < 1 || LINE.length > 140 || LINE.trim().length === 0 || LINE.includes("\n")) {
-    throw new Error("entry line fails gate: must be 1-140 chars, one line, not blank");
+  const size: number = LINE.length;
+  const blankOnly: boolean = LINE.trim().length === 0;
+  const spansLines: boolean = LINE.includes("\n");
+  if (size < 1 || size > 140 || blankOnly || spansLines) {
+    throw new Error("entry line rejected: outside the one-line gate");
   }
   const outDir: string = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
   mkdirSync(outDir, { recursive: true });
