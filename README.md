@@ -1,8 +1,8 @@
 # The Pettiest Line a Program Ever Delivered — entry v2 (revised)
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
-[![entry: 83 chars](https://img.shields.io/badge/entry-83%20chars-brightgreen)](./main.ts)
-[![license: MIT](https://img.shields.io/badge/license-MIT-green)](./LICENSE)
+[![make.fun bounty](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![entry rank](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Gyokuen01/pettiest-line-v2/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
+[![entry reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/Gyokuen01/pettiest-line-v2/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 
 A [make.fun](https://make.fun) bounty entry: one line, at most 140 characters,
 naming the pettiest thing a piece of software has ever done to a person.
